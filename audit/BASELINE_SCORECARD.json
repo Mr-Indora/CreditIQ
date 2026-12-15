@@ -1,0 +1,23 @@
+{
+  "source_commit": "bce5cf0718a9996bdb54e6c9294faf88fcb007a2",
+  "provenance": "Historical Kaggle Draft Session observed in prior task; saved version 1 reported zero seconds and lacked outputs. Not independently re-executed here.",
+  "dataset": "Home Credit Default Risk",
+  "synthetic": false,
+  "cpu_count": 4,
+  "pipeline_seconds": 500,
+  "tests": {
+    "passed": 36,
+    "seconds": 36.23
+  },
+  "model": "LightGBM",
+  "features": 179,
+  "holdout_rows": 61503,
+  "metrics": {
+    "roc_auc": 0.7823,
+    "pr_auc": 0.2778,
+    "brier": 0.0661,
+    "log_loss": 0.2383
+  },
+  "calibration": "none",
+  "evidence_archive": "creditiq_evidence.zip in Kaggle draft output; retrieval and checksum pending"
+}
